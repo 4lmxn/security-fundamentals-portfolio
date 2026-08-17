@@ -1,0 +1,43 @@
+Aug 15 14:22:07 srv-app-01 sshd[9114]: Accepted publickey for alman from 10.20.0.31 port 49022 ssh2: RSA SHA256:8Kd2mYbQ1uZq0Xz9pLwR7cVtA3sNfE6HgJ4iO5yTnBk
+Aug 15 14:22:07 srv-app-01 systemd-logind[712]: New session 12 of user alman.
+Aug 15 14:41:33 srv-app-01 sshd[9114]: pam_unix(sshd:session): session closed for user alman
+Aug 17 07:58:12 srv-app-01 sshd[1021]: Server listening on 0.0.0.0 port 22.
+Aug 17 09:02:41 srv-app-01 sshd[1440]: Accepted publickey for deploy from 10.20.0.14 port 51422 ssh2: RSA SHA256:Qw3rTy7uIoP0aSdFgHjKlZxCvBnM2eR8tYuIoPaSdFg
+Aug 17 09:02:41 srv-app-01 systemd-logind[712]: New session 41 of user deploy.
+Aug 17 09:15:08 srv-app-01 sudo:  deploy : TTY=pts/0 ; PWD=/srv/app ; USER=root ; COMMAND=/usr/bin/systemctl restart app
+Aug 17 10:03:12 srv-app-01 sshd[1488]: Failed password for alman from 10.20.0.31 port 49177 ssh2
+Aug 17 10:03:29 srv-app-01 sshd[1488]: Accepted password for alman from 10.20.0.31 port 49177 ssh2
+Aug 17 10:31:55 srv-app-01 sshd[1502]: Accepted password for ops from 10.20.0.44 port 49180 ssh2
+Aug 17 11:04:19 srv-app-01 CRON[1533]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 17 11:12:02 srv-app-01 sshd[1611]: Invalid user admin from 203.0.113.45 port 52301
+Aug 17 11:12:02 srv-app-01 sshd[1611]: Failed password for invalid user admin from 203.0.113.45 port 52301 ssh2
+Aug 17 11:12:09 srv-app-01 sshd[1613]: Invalid user oracle from 203.0.113.45 port 52310
+Aug 17 11:12:09 srv-app-01 sshd[1613]: Failed password for invalid user oracle from 203.0.113.45 port 52310 ssh2
+Aug 17 11:12:17 srv-app-01 sshd[1615]: Failed password for invalid user postgres from 203.0.113.45 port 52318 ssh2
+Aug 17 11:12:26 srv-app-01 sshd[1617]: Failed password for invalid user jenkins from 203.0.113.45 port 52327 ssh2
+Aug 17 11:12:38 srv-app-01 sshd[1619]: Failed password for invalid user test from 203.0.113.45 port 52339 ssh2
+Aug 17 11:12:51 srv-app-01 sshd[1621]: Failed password for backup from 203.0.113.45 port 52351 ssh2
+Aug 17 11:13:04 srv-app-01 sshd[1623]: Failed password for backup from 203.0.113.45 port 52364 ssh2
+Aug 17 11:13:22 srv-app-01 sshd[1625]: Failed password for backup from 203.0.113.45 port 52380 ssh2
+Aug 17 11:14:50 srv-app-01 sshd[1627]: Accepted password for backup from 203.0.113.45 port 52402 ssh2
+Aug 17 11:14:50 srv-app-01 systemd-logind[712]: New session 44 of user backup.
+Aug 17 11:15:11 srv-app-01 sudo:  backup : TTY=pts/2 ; PWD=/home/backup ; USER=root ; COMMAND=/bin/bash
+Aug 17 13:20:04 srv-app-01 sshd[1802]: Failed password for root from 198.51.100.23 port 40112 ssh2
+Aug 17 13:20:41 srv-app-01 sshd[1804]: Failed password for root from 198.51.100.23 port 40129 ssh2
+Aug 17 13:21:19 srv-app-01 sshd[1806]: Failed password for root from 198.51.100.23 port 40147 ssh2
+Aug 17 13:22:02 srv-app-01 sshd[1808]: Failed password for root from 198.51.100.23 port 40166 ssh2
+Aug 17 13:22:47 srv-app-01 sshd[1810]: Failed password for root from 198.51.100.23 port 40188 ssh2
+Aug 17 13:23:30 srv-app-01 sshd[1812]: Failed password for root from 198.51.100.23 port 40203 ssh2
+Aug 17 13:24:18 srv-app-01 sshd[1814]: Failed password for root from 198.51.100.23 port 40221 ssh2
+Aug 17 13:25:02 srv-app-01 sshd[1816]: Failed password for root from 198.51.100.23 port 40240 ssh2
+Aug 17 13:25:55 srv-app-01 sshd[1818]: Failed password for root from 198.51.100.23 port 40262 ssh2
+Aug 17 13:26:40 srv-app-01 sshd[1820]: Failed password for root from 198.51.100.23 port 40281 ssh2
+Aug 17 13:27:29 srv-app-01 sshd[1822]: Failed password for root from 198.51.100.23 port 40299 ssh2
+Aug 17 13:28:11 srv-app-01 sshd[1824]: Failed password for root from 198.51.100.23 port 40317 ssh2
+Aug 17 13:29:03 srv-app-01 sshd[1826]: error: maximum authentication attempts exceeded for root from 198.51.100.23 port 40317 ssh2 [preauth]
+Aug 17 16:44:52 srv-app-01 sshd[1990]: Accepted publickey for deploy from 10.20.0.14 port 51770 ssh2: RSA SHA256:Qw3rTy7uIoP0aSdFgHjKlZxCvBnM2eR8tYuIoPaSdFg
+Aug 17 21:40:16 srv-app-01 sshd[2104]: Accepted publickey for backup from 10.20.0.9 port 44118 ssh2: ED25519 SHA256:Lp9QwErTyUiOpAsDfGhJkLzXcVbNm1Q2w3E4r5T6y7U
+Aug 18 02:47:33 srv-app-01 sshd[2311]: Accepted password for root from 203.0.113.77 port 33914 ssh2
+Aug 18 02:47:33 srv-app-01 systemd-logind[712]: New session 51 of user root.
+Aug 18 02:48:02 srv-app-01 sshd[2311]: pam_unix(sshd:session): session opened for user root by (uid=0)
+Aug 18 09:11:47 srv-app-01 sshd[2455]: Accepted publickey for deploy from 10.20.0.14 port 52033 ssh2: RSA SHA256:Qw3rTy7uIoP0aSdFgHjKlZxCvBnM2eR8tYuIoPaSdFg

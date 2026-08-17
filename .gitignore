@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Never commit real logs or extracted evidence - they contain host names,
+# usernames and source IPs.
+*.log
+!samples/*.log
+evidence-*.json
+tests/_clean.log
